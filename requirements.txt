@@ -1,0 +1,8 @@
+fastapi
+pymysql
+pytz
+sqlalchemy
+cloud-sql-python-connector[pymysql]
+uvicorn
+reportlab
+firebase-admin
